@@ -8,4 +8,4 @@
 [Hardware]: ../wiki/Hardware
 [Software]: ../wiki/Software
 [Utility Programs]: ../wiki/Utility-Programs
-[Sprites and Bitmaps]: ..wiki/Sprites-and-Bitmaps
+[Sprites and Bitmaps]: ../wiki/Sprites-and-Bitmaps
