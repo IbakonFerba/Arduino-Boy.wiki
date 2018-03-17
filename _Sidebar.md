@@ -3,6 +3,13 @@
   - [Software]
     - [Utility Programs]
     - [Sprites and Bitmaps]
+    - [Programming for the Arduino-Boy]
+      - [Input]
+      - [Text]
+      - [Vector2]
+      - [Rendering]
+      - [Observer Pattern]
+      
 
 [Home]: ../wiki
 [Hardware]: ../wiki/Hardware
@@ -12,3 +19,6 @@
 [Input]: ../wiki/Input
 [Observer Pattern]: ../wiki/Observer-Pattern
 [Programming for the Arduino-Boy]: ../wiki/Programming-for-the-Arduino-Boy
+[Rendering]: ../wiki/Rendering
+[Text]: ../wiki/Text
+[Vector2]: ../wiki/Vector2
