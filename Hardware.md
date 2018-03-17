@@ -7,7 +7,7 @@
 - optional a socket for the Arduino so you can take it out of the device and use it for other projects
 
 # Assembly
-For assembling the Arduino-Boy, have a look at this schematic: http://www.schematics.com/project/arduinoboy-90671/
+For assembling the Arduino-Boy, have a look at [this schematic](http://www.schematics.com/project/arduinoboy-90671/ "Arduino-Boy Schematic").
 
 Make sure everything is attachted to the correct pins of the Arduino, otherwise the software wont work out of the box and you would have to adjust all pin definitions.
 
