@@ -1,1 +1,3 @@
-test
+- [Home]
+
+[Home]: ../wiki/home
