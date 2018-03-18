@@ -1,4 +1,4 @@
-![ArduinoBoy](https://preview.ibb.co/hSV6pc/Arduino_Boy.png)
+![Arduino-Boy](https://preview.ibb.co/hSV6pc/Arduino_Boy.png)
 
 **Welcome to the Arduino-Boy wiki!**
 
