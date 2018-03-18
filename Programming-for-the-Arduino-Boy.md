@@ -40,7 +40,7 @@ Usage in your program:
 ```C
 void stopProgram(Input* ptrInputManager) override;
 ```
-`stopProgramm is called every time you terminate the program by going back to the menu of the Arduino-Boy. It gets passed the [Input Manager](../wiki/Input) so you can unregister the program from receiving input events, so it does not do things in the background while not being active. (Your program has to be also derived from `Observer` for thsi, more on that [here](../wiki/Observer-Pattern "Observer Pattern"))
+`stopProgram` is called every time you terminate the program by going back to the menu of the Arduino-Boy. It gets passed the [Input Manager](../wiki/Input) so you can unregister the program from receiving input events, so it does not do things in the background while not being active. (Your program has to be also derived from `Observer` for thsi, more on that [here](../wiki/Observer-Pattern "Observer Pattern"))
 
 You can do all the finishing actions of your program here, for example freeing memory or resetting the program so it starts from a fresh state when you restate it (remember, the program instance never is destroyed, so if you use `new` anywhere in your code you might want to `delete` here)
 
