@@ -2,7 +2,7 @@ Rendering is done by the `Display` class.
 
 It manages drawing, rendering and clearing the display. It is also the place where the pins for the rows and the columns of the display are defined.
 
-If you are writing programs on top of my [`ArduinoBoyProgramm`](../blob/master/ArduinoBoy/ArduinoBoyProgram.h) class, you don't have to include it because it is allready included in that class. Otherwise you have to
+If you are writing programs on top of my [`ArduinoBoyProgramm`](../blob/master/ArduinoBoy/ArduinoBoyProgram.h) class, you don't have to include it because it is already included in that class. Otherwise you have to
 ```C
 #include "Display.h"
 ```
