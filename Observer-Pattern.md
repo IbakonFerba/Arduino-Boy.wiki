@@ -22,7 +22,7 @@ Function | Effect
 ### protected
 Function | Effect
 -- | --
-`virtual void notifyObservers() const` | Iterates through the list of observers and calles their `notify` function with the `m_observerMessage` passed in. You can override this function if you need to.
+`virtual void notifyObservers() const` | Iterates through the list of observers and calles their `notify` function with the `m_observerMessage` passed in. Call it whenever you want to send the `m_observerMessage` to the registered Observers. You can override this function if you need to.
 
 
 
@@ -36,6 +36,9 @@ In my implementation, all Observers have to be derived from the `Observer` class
 ## Functions
 Function | Effect
 -- | --
+`virtual void notify(const Message& rMessage) = 0` | This function is called by Subjects when the Observer should be notified. The Subject passes its `m_observerMessage` member variable into this function. Depending on the content of this message, you can do different things in the observer.
+
+
 
 
 # Message
