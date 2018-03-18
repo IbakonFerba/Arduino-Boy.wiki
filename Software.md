@@ -10,3 +10,4 @@
   - [Observer Pattern](../wiki/Observer-Pattern)
     - [Subject](../wiki/Observer-Pattern#subject)
     - [Observer](../wiki/Observer-Pattern#observer)
+    - [Message](../wiki/Observer-Pattern#message)
