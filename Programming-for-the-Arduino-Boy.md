@@ -40,7 +40,7 @@ Usage in your program:
 ```C
 void stopProgram(Input* ptrInputManager) override;
 ```
-`stopProgram` is called every time you terminate the program by going back to the menu of the Arduino-Boy. It gets passed the [Input Manager](../wiki/Input) so you can unregister the program from receiving input events, so it does not do things in the background while not being active. (Your program has to be also derived from `Observer` for thsi, more on that [here](../wiki/Observer-Pattern "Observer Pattern"))
+`stopProgram` is called every time you terminate the program by going back to the menu of the Arduino-Boy. It gets passed the [Input Manager](../wiki/Input) so you can un-register the program from receiving input events, so it does not do things in the background while not being active. (Your program has to be also derived from `Observer` for thsi, more on that [here](../wiki/Observer-Pattern "Observer Pattern"))
 
 You can do all the finishing actions of your program here, for example freeing memory or resetting the program so it starts from a fresh state when you restate it (remember, the program instance never is destroyed, so if you use `new` anywhere in your code you might want to `delete` here)
 
@@ -50,7 +50,7 @@ Usage in your program:
 void updateProgram(const float& rDeltaTime) override;
 ```
 
-`updateProgram` is called every frame before `renderProgram` as long as the program is running. It gets passed the time in seconds that ellapsed since the last frame, so you can make things time dependent and not processing speed dependent.
+`updateProgram` is called every frame before `renderProgram` as long as the program is running. It gets passed the time in seconds that elapsed since the last frame, so you can make things time dependent and not processing speed dependent.
 
 This is the loop of your program, all logic that needs to run every frame should be called from here.
 
