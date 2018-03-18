@@ -9,7 +9,7 @@
 # Assembly
 For assembling the Arduino-Boy, have a look at [this schematic](http://www.schematics.com/project/arduinoboy-90671/ "Arduino-Boy Schematic").
 
-Make sure everything is attachted to the correct pins of the Arduino, otherwise the software won't work out of the box and you would have to adjust all pin definitions.
+Make sure everything is attached to the correct pins of the Arduino, otherwise the software won't work out of the box and you would have to adjust all pin definitions.
 
 This is what my device looks like:
 
