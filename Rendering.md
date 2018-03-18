@@ -7,6 +7,8 @@ If you are writing programs on top of my [`ArduinoBoyProgramm`](../blob/master/A
 #include "Display.h"
 ```
 
+In `ArduinoBoyProgram` the `renderProgram` function is called after `updateProgram`. Drawing to the screen and clearing the stored image is the last thing that happens in every frame.
+
 ## Functions
 Function | Effect
 -- | --
