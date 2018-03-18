@@ -6,3 +6,5 @@
   - [Vector2](../wiki/Vector2)
   - [Rendering](../wiki/Rendering)
   - [Observer Pattern](../wiki/Observer-Pattern)
+    - [Subject](../wiki/Observer-Pattern#subject)
+    - [Observer](../wiki/Observer-Pattern#observer)
