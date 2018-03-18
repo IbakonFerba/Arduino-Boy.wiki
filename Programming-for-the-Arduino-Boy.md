@@ -20,6 +20,8 @@ void setMenuInfo() {
   }
 }
 ```
+You can use the [Icon Creator](../wiki/Utility-Programs#icon-creator) to conveniently create those icons.
+
 
 ## ArduinoBoyProgram Functions
 `ArduinoBoyProgram` has four purely virtual functions that you have to implement and that you can use for the execution of your program.
@@ -29,7 +31,7 @@ Usage in your program:
 ```C
 void startProgram(Input* ptrInputManager) override;
 ```
-`startProgram` is called every time you select the program in the menu after the title finished scrolling through the display. It gets passed the Input Manager so you can register the program to listen for input events (Your program has to be also derived from `Observer` for thsi, more on that [here](../wiki/Observer-Pattern "Observer Pattern"))
+`startProgram` is called every time you select the program in the menu after the title finished scrolling through the display. It gets passed the [Input Manager](../wiki/Input) so you can register the program to listen for input events (Your program has to be also derived from `Observer` for thsi, more on that [here](../wiki/Observer-Pattern "Observer Pattern"))
 
 You can do all the setup your program needs in this function.
 
@@ -38,7 +40,7 @@ Usage in your program:
 ```C
 void stopProgram(Input* ptrInputManager) override;
 ```
-`stopProgramm is called every time you terminate the program by going back to the menu of the Arduino-Boy. It gets passed the Input Manager so you can unregister the program from receiving input events, so it does not do things in the background while not being active.
+`stopProgramm is called every time you terminate the program by going back to the menu of the Arduino-Boy. It gets passed the [Input Manager](../wiki/Input) so you can unregister the program from receiving input events, so it does not do things in the background while not being active. (Your program has to be also derived from `Observer` for thsi, more on that [here](../wiki/Observer-Pattern "Observer Pattern"))
 
 You can do all the finishing actions of your program here, for example freeing memory or resetting the program so it starts from a fresh state when you restate it (remember, the program instance never is destroyed, so if you use `new` anywhere in your code you might want to `delete` here)
 
@@ -50,8 +52,14 @@ void updateProgram(const float& rDeltaTime) override;
 
 `updateProgram` is called every frame before `renderProgram` as long as the program is running. It gets passed the time in seconds that ellapsed since the last frame, so you can make things time dependent and not processing speed dependent.
 
+This is the loop of your program, all logic that needs to run every frame should be called from here.
+
 ### renderProgram
 Usage in your program:
 ```C
 void renderProgram(Display& rDisplay) const override;
 ```
+
+`renderProgram` is called every frame after `updateProgram` as long as the program is running. It gets passed the instance of [`Display`](../wiki/Rendering "Rendering") that is controlling the display of the ArduinoBoy.
+
+Use it to draw anything that needs to be rendered on the screen.
