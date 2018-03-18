@@ -2,6 +2,8 @@
   - [Hardware]
   - [Software]
     - [Utility Programs]
+      - [Char Creator]
+      - [Icon Creator]
     - [Sprites and Bitmaps]
     - [Programming for the Arduino-Boy]
       - [Input]
@@ -17,6 +19,8 @@
 [Hardware]: ../wiki/Hardware
 [Software]: ../wiki/Software
 [Utility Programs]: ../wiki/Utility-Programs
+[Char Creator]: ../wiki/Utility-Programs#char-creator
+[Icon Creator]: ../wiki/Utility-Programs#icon-creator
 [Sprites and Bitmaps]: ../wiki/Sprites-and-Bitmaps
 [Input]: ../wiki/Input
 [Observer Pattern]: ../wiki/Observer-Pattern
