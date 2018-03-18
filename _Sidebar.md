@@ -9,6 +9,8 @@
       - [Vector2]
       - [Rendering]
       - [Observer Pattern]
+        - [Subject]
+        - [Observer]
       
 
 [Home]: ../wiki
@@ -22,3 +24,5 @@
 [Rendering]: ../wiki/Rendering
 [Text]: ../wiki/Text
 [Vector2]: ../wiki/Vector2
+[Subject]: ../wiki/Observer-Pattern#subject
+[Observer]: ../wiki/Observer-Pattern#observer
