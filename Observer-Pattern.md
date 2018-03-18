@@ -10,7 +10,7 @@ Member Variable | Meaning
 `static const byte MAX_OBSERVERS` | The max number of observers that can be registered to one subject. Because of the limited memory of the Arduino, I did not use a dynamically allocated list but a normal array instead.
 `short m_lastObserver` | The index of the last registered Observer in the array. If there are no observers this is `-1`. Usually you don't need to touch this variable.
 `Observer* m_observers[MAX_OBSERVERS]` | The list of registered observers that should get notified. Usually you donÄt have to touch this array directly.
-`Message m_observerMessage` | The message that will be sent when the observers are notified. More on this under [Message](#message). This is the only variable you want to change regulary because it can be used to do different things in the Observer.
+`Message m_observerMessage` | The message that will be sent when the observers are notified. More on this under [Message](#message). This is the only variable you want to change regularly because it can be used to do different things in the Observer.
 
 ## Functions
 ### public
@@ -22,7 +22,7 @@ Function | Effect
 ### protected
 Function | Effect
 -- | --
-`virtual void notifyObservers() const` | Iterates through the list of observers and calles their `notify` function with the `m_observerMessage` passed in. Call it whenever you want to send the `m_observerMessage` to the registered Observers. You can override this function if you need to.
+`virtual void notifyObservers() const` | Iterates through the list of observers and calls their `notify` function with the `m_observerMessage` passed in. Call it whenever you want to send the `m_observerMessage` to the registered Observers. You can override this function if you need to.
 
 
 
@@ -42,7 +42,7 @@ Function | Effect
 
 
 # Message
-`Message` is a struct containing information that should be sent from a Subject to an Observer. It and everything concerning it is defined in [Observer.h](../blob/master/ArduinoBoy/Observer.h). You can add whatever you want to be sent to it, and because the variable of this type is only passed by reference it should be no problem if this struct cointains quite a bit of information. Currently it contains the following information:
+`Message` is a struct containing information that should be sent from a Subject to an Observer. It and everything concerning it is defined in [Observer.h](../blob/master/ArduinoBoy/Observer.h). You can add whatever you want to be sent to it, and because the variable of this type is only passed by reference it should be no problem if this struct contains quite a bit of information. Currently it contains the following information:
 
 Member Variable | Meaning
 -- | --
