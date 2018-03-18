@@ -1,5 +1,9 @@
 - [Home]
   - [Controls]
+    - [Operating System]
+    - [Snake]
+    - [Paint]
+    - [Break-Out]
   - [Hardware]
   - [Software]
     - [Utility Programs]
@@ -34,3 +38,7 @@
 [Observer]: ../wiki/Observer-Pattern#observer
 [Message]: ../wiki/Observer-Pattern#message
 [Controls]: ../wiki/Controls
+[Operating System]: ../wiki/Controls#operating-system
+[Snake]: ../wiki/Controls#snake
+[Paint]: ../wiki/Controls#paint
+[Break-Out]: ../wiki/Controls#break-out
