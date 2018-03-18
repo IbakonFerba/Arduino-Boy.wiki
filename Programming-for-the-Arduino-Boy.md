@@ -1,4 +1,4 @@
-Programming a program for the Arduino Boy using my Operating System is pretty straight foreward. I provided a base class for all Programs, `ArduinoBoyProgram` as an interface for the operating system to communicate with any program. As long as you implement all functions of that class, your program should run. There are however still some things to consider, and I will talk about those things here.
+Programming a program for the Arduino Boy using my Operating System is pretty straight forward. I provided a base class for all Programs, `ArduinoBoyProgram` as an interface for the operating system to communicate with any program. As long as you implement all functions of that class, your program should run. There are however still some things to consider, and I will talk about those things here.
 
 When you create a new program, the first thing you should do is register it in the Operating System, otherwise it won't appear on the Arduino-Boy. To do this you have to open [OperatingSystem.h](../blob/master/ArduinoBoy/OperatingSystem.h) and update `NUM_OF_PROGRAMS` in line 68 and add an instance of the new program to the array `m_programs` in line 69.
 
@@ -9,7 +9,7 @@ String title = "";
 byte icon[HEIGHT] = {0, 0, 0, 0, 0, 0, 0, 0};
 ``` 
 
-The icon is stored in the compressed format that is explained [here](../wiki/Sprites-and-Bitmaps "Sprites and Bitmaps"). I recommend having a function to set those values in every program that is called in the constructor of the program:
+The icon is stored in the compressed format that is explained [here](../wiki/Sprites-and-Bitmaps "Sprites and Bitmaps"). I recommend having a function to set these values in every program that is called in the constructor of the program:
 ```C
 void setMenuInfo() {
   title = "YourTitle";
