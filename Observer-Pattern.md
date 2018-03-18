@@ -42,3 +42,9 @@ Function | Effect
 
 
 # Message
+`Message` is a struct containing information that should be sent from a Subject to an Observer. It and everything concerning it is defined in [Observer.h](../blob/master/ArduinoBoy/Observer.h). You can add whatever you want to be sent to it, and because the variable of this type is only passed by reference it should be no problem if this struct cointains quite a bit of information. Currently it contains the following information:
+
+Member Variable | Meaning
+-- | --
+`MessageType type` | The type of the message. This is an `enum class` defined in the same file and is basically a tag for the message. You can add your own types by simply adding to the `enum class MessageType`. By default it is `MessageType::STD`
+`SecondaryMessageType secondaryType` | The secondary type of the message. This is an enum class defined in the same file and is like a second tag for the message. You can add your own types by simply adding to the `enum class SecondaryMessageType`. By default it is `SecondaryMessageType::STD`
