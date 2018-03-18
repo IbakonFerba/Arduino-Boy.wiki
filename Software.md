@@ -1,2 +1,8 @@
 - [Utility Programs](../wiki/Utility-Programs)
 - [Sprites and Bitmaps](../wiki/Sprites-and-Bitmaps)
+- [Programming for the Arduino-Boy](../wiki/Programming-for-the-Arduino-Boy)
+  - [Input](../wiki/Input)
+  - [Text](../wiki/Text)
+  - [Vector2](../wiki/Vector2)
+  - [Rendering](../wiki/Rendering)
+  - [Observer Pattern](../wiki/Observer-Pattern)
