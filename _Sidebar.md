@@ -14,6 +14,7 @@
       - [Observer Pattern]
         - [Subject]
         - [Observer]
+        - [Message]
       
 
 [Home]: ../wiki
@@ -31,4 +32,5 @@
 [Vector2]: ../wiki/Vector2
 [Subject]: ../wiki/Observer-Pattern#subject
 [Observer]: ../wiki/Observer-Pattern#observer
+[Message]: ../wiki/Observer-Pattern#message
 [Controls]: ../wiki/Controls
