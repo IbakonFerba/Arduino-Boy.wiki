@@ -1,4 +1,5 @@
 - [Home]
+  - [Controls]
   - [Hardware]
   - [Software]
     - [Utility Programs]
@@ -30,3 +31,4 @@
 [Vector2]: ../wiki/Vector2
 [Subject]: ../wiki/Observer-Pattern#subject
 [Observer]: ../wiki/Observer-Pattern#observer
+[Controls]: ../wiki/Controls
