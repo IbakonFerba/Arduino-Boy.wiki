@@ -31,7 +31,7 @@ Usage in your program:
 ```C
 void startProgram(Input* ptrInputManager) override;
 ```
-`startProgram` is called every time you select the program in the menu after the title finished scrolling through the display. It gets passed the [Input Manager](../wiki/Input) so you can register the program to listen for input events (Your program has to be also derived from `Observer` for thsi, more on that [here](../wiki/Observer-Pattern "Observer Pattern"))
+`startProgram` is called every time you select the program in the menu after the title finished scrolling through the display. It gets passed the [Input Manager](../wiki/Input) so you can register the program to listen for input events (Your program has to be also derived from `Observer` for this, more on that [here](../wiki/Observer-Pattern "Observer Pattern"))
 
 You can do all the setup your program needs in this function.
 
